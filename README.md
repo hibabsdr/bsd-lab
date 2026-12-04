@@ -7,23 +7,23 @@ Everything is coded **by hand, no cryptography library** (Python 3, nothing to i
 
 | Brick | TP | Content | File | Status |
 |---|---|---|---|---|
-| 1 | Le message à trois couches | César, Substitution, Transposition | `cryptobox.py` | done |
+| 1 | Le message à trois couches | César, Substitution, Transposition | `trois_couches.py` | done |
 | - | Vigenère | Vigenère + frequency analysis | `vigenere.py` | done |
 | 2+ | to come | completed each session | | |
 
 ## Run
 
 ```bash
-python cryptobox.py     # brick 1: menu (César, Substitution, Transposition)
-python vigenere.py      # Vigenère encrypt / decrypt / crack
-python -c "import cryptobox; cryptobox.tests()"   # run brick 1 tests
+python trois_couches.py   # brick 1: menu (César, Substitution, Transposition)
+python vigenere.py        # Vigenère encrypt / decrypt / crack
+python -c "import trois_couches; trois_couches.tests()"   # run brick 1 tests
 ```
 
 ## Structure
 
 ```
-├── cryptobox.py   # brick 1
-├── vigenere.py    # Vigenère
+├── trois_couches.py   # brick 1
+├── vigenere.py        # Vigenère
 └── README.md
 ```
 
@@ -75,4 +75,4 @@ If `L` is unknown, the program tries `L = 2` to `10`; the right length is the **
 
 ## Authors
 
-BOUSSDERE HIBA, SAYAH KHADIJA
+HIBA BOUSSDER , SAYAH KHADIJA 
