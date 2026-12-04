@@ -8,8 +8,8 @@ Everything is coded **by hand, no cryptography library** (Python 3, nothing to i
 | Brick | TP | Content | File | Status |
 |---|---|---|---|---|
 | 1 | Le message à trois couches | César, Substitution, Transposition | `trois_couches.py` | done |
-| - | Vigenère | Vigenère + frequency analysis | `vigenere.py` | done |
-| 2+ | to come | completed each session | | |
+| 2 | Vigenère | Vigenère + frequency analysis | `vigenere.py` | done |
+| 3+ | to come | completed each session | | |
 
 ## Run
 
